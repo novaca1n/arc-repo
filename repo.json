@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "repoId": "official",
+  "name": "novaca1n/arc-repo",
+  "description": "Official curated .arc plugins for Nothing OS.",
+  "plugins": [
+    {
+      "id": "dev.novacain.arc.clocks",
+      "name": "Lockscreen Clocks",
+      "description": "Adds 67 crDroid lockscreen clock faces, including OOS, with customizable scale, color, alignment, time format, and AOD brightness.",
+      "author": "NovaCain",
+      "category": "clocks",
+      "version": "1.0.2",
+      "versionCode": 3,
+      "apiVersion": 1,
+      "targets": [
+        "com.android.systemui"
+      ],
+      "allowSystemServer": false,
+      "hasScript": false,
+      "hasDex": true,
+      "sha256": "acdb3ccd197e5b94bb1c9cb40d6d8d762f1e5ebe7ffbf31d6bd807e0bdbc095a",
+      "sizeBytes": 14572,
+      "downloadUrl": "plugins/dev.novacain.arc.clocks-1.0.2.arc",
+      "descriptionRu": "67 циферблатов crDroid, включая OOS, с настройками масштаба, цвета, формата времени и яркости AOD."
+    },
+    {
+      "id": "dev.novacain.arc.color-engine",
+      "name": "Adaptive Color Engine",
+      "description": "Applies dynamic Material You wallpaper color palettes across SystemUI, Nothing Launcher, and Nothing widgets.",
+      "author": "NovaCain",
+      "category": "visual",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "apiVersion": 1,
+      "targets": [
+        "com.android.systemui",
+        "com.nothing.launcher"
+      ],
+      "allowSystemServer": false,
+      "hasScript": false,
+      "hasDex": true,
+      "sha256": "5cec3337d68a6901bd41d9df934a32f05e896d3800b276a4a9bdb80404f254a9",
+      "sizeBytes": 20213,
+      "downloadUrl": "plugins/dev.novacain.arc.color-engine-1.0.0.arc",
+      "descriptionRu": "Динамические палитры Material You по обоям для SystemUI, Nothing Launcher и виджетов Nothing."
+    },
+    {
+      "id": "dev.novacain.arc.depth",
+      "name": "Lockscreen Depth Clipping",
+      "description": "Clips the lockscreen depth-effect foreground cutout cleanly above the clock with adjustable overlap and custom PNG mask support.",
+      "author": "NovaCain",
+      "category": "visual",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "apiVersion": 1,
+      "targets": [
+        "com.android.systemui"
+      ],
+      "allowSystemServer": false,
+      "hasScript": false,
+      "hasDex": true,
+      "sha256": "34e451001f485a9f6b892ac74142bb3abc2b6157ef5bd7a231f35e175957d2de",
+      "sizeBytes": 10174,
+      "downloadUrl": "plugins/dev.novacain.arc.depth-1.0.0.arc",
+      "descriptionRu": "Управляет перекрытием часов передним планом на экране блокировки. Поддерживает собственную PNG-маску."
+    },
+    {
+      "id": "dev.novacain.arc.glass",
+      "name": "Glass Shade & Drawer",
+      "description": "Adds frosted transparency, blur, and subtle grain to the notification shade, volume panel, app drawer, and notification cards.",
+      "author": "NovaCain",
+      "category": "visual",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "apiVersion": 1,
+      "targets": [
+        "com.android.systemui",
+        "com.nothing.launcher"
+      ],
+      "allowSystemServer": false,
+      "hasScript": false,
+      "hasDex": true,
+      "sha256": "119a559023ae6bcb55aa72e4c6359754a1d332d8a53758326c85ae420fbd27e4",
+      "sizeBytes": 17508,
+      "downloadUrl": "plugins/dev.novacain.arc.glass-1.0.0.arc",
+      "descriptionRu": "Матовое стекло, размытие и зерно для шторки, панели громкости, меню приложений и карточек уведомлений."
+    },
+    {
+      "id": "dev.novacain.arc.home-screen-gravity",
+      "name": "Home Screen Gravity",
+      "description": "Turns home screen icons, folders, and widgets into interactive falling objects driven by shake and tilt sensors.",
+      "author": "NovaCain",
+      "category": "motion",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "apiVersion": 1,
+      "targets": [
+        "com.nothing.launcher"
+      ],
+      "allowSystemServer": false,
+      "hasScript": false,
+      "hasDex": true,
+      "sha256": "5902c730c599cd51a91bb247b869d46a72ed3c6115de0910670a6889a688d5d4",
+      "sizeBytes": 18777,
+      "downloadUrl": "plugins/dev.novacain.arc.home-screen-gravity-1.0.0.arc",
+      "descriptionRu": "Иконки, папки и виджеты рабочего стола падают при наклоне и встряхивании телефона."
+    },
+    {
+      "id": "dev.novacain.arc.icon-resize",
+      "name": "Icon Resize",
+      "description": "Lets you drag-resize home screen icons to custom grid spans and turns 2×1 folders into blurred capsules.",
+      "author": "NovaCain",
+      "category": "visual",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "apiVersion": 1,
+      "targets": [
+        "com.nothing.launcher"
+      ],
+      "allowSystemServer": false,
+      "hasScript": false,
+      "hasDex": true,
+      "sha256": "9353f3bbb324d95bd47eeab00c6e766aa5d159d55a5b080e0497c6617a4b90c6",
+      "sizeBytes": 23629,
+      "downloadUrl": "plugins/dev.novacain.arc.icon-resize-1.0.0.arc",
+      "descriptionRu": "Меняет размер иконок по сетке перетаскиванием и оформляет папки 2×1 как размытые капсулы."
+    },
+    {
+      "id": "dev.novacain.arc.lucent",
+      "name": "Lucent Folders & Widgets",
+      "description": "Styles Nothing Launcher folders and widgets with translucent frosted glass, blurred wallpaper backdrops, and surface grain.",
+      "author": "NovaCain",
+      "category": "visual",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "apiVersion": 1,
+      "targets": [
+        "com.nothing.launcher"
+      ],
+      "allowSystemServer": false,
+      "hasScript": false,
+      "hasDex": true,
+      "sha256": "8c1854e6f3e8441622b3aee7369fa9a6b327b15493359e316388773eb1b09d33",
+      "sizeBytes": 13215,
+      "downloadUrl": "plugins/dev.novacain.arc.lucent-1.0.0.arc",
+      "descriptionRu": "Матовое стекло, размытие обоев и зерно для папок и виджетов Nothing Launcher."
+    },
+    {
+      "id": "dev.novacain.arc.motion",
+      "name": "Arc Motion Engine",
+      "description": "Replaces launcher open/close animations, workspace scale and blur, edge stretch, and window or shade transitions with tunable spring physics.",
+      "author": "NovaCain",
+      "category": "motion",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "apiVersion": 1,
+      "targets": [
+        "com.nothing.launcher",
+        "com.android.systemui"
+      ],
+      "allowSystemServer": false,
+      "hasScript": false,
+      "hasDex": true,
+      "sha256": "db4321891510f455980bef9b04b6e86721e29908c467343f7817d7813d0efdcd",
+      "sizeBytes": 81666,
+      "downloadUrl": "plugins/dev.novacain.arc.motion-1.0.0.arc",
+      "descriptionRu": "Пружинные анимации запуска и закрытия приложений, рабочего стола, растяжения края и шторки."
+    },
+    {
+      "id": "dev.novacain.arc.nav",
+      "name": "Gesture Bar Style",
+      "description": "Customizes gesture navigation bar width, thickness, opacity, and Material You accent color across SystemUI and the taskbar.",
+      "author": "NovaCain",
+      "category": "visual",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "apiVersion": 1,
+      "targets": [
+        "com.android.systemui",
+        "com.nothing.launcher"
+      ],
+      "allowSystemServer": false,
+      "hasScript": false,
+      "hasDex": true,
+      "sha256": "a5cea70956ae7aa62e2e8131fa8f26c31c1c62a3bda658cfbac82b9aa279c0ad",
+      "sizeBytes": 8095,
+      "downloadUrl": "plugins/dev.novacain.arc.nav-1.0.0.arc",
+      "descriptionRu": "Настраивает ширину, толщину, прозрачность и акцентный цвет полосы жестовой навигации и панели задач."
+    },
+    {
+      "id": "dev.novacain.arc.settings-entry",
+      "name": "Settings Entry",
+      "description": "Adds a customizable Arc shortcut row at the top of Android Settings.",
+      "author": "NovaCain",
+      "category": "system",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "apiVersion": 1,
+      "targets": [
+        "com.android.settings"
+      ],
+      "allowSystemServer": false,
+      "hasScript": false,
+      "hasDex": true,
+      "sha256": "801556d0abc02ded2c566f151611de3cf6b46451393b2239ae03975b5c15a192",
+      "sizeBytes": 8799,
+      "downloadUrl": "plugins/dev.novacain.arc.settings-entry-1.0.0.arc",
+      "descriptionRu": "Добавляет настраиваемую строку быстрого входа в arc вверху системных настроек."
+    },
+    {
+      "id": "dev.novacain.arc.settings-entry-style",
+      "name": "Settings Entry Style",
+      "description": "Applies a ready-made primary-accent styling preset to the Arc shortcut row in Android Settings.",
+      "author": "NovaCain",
+      "category": "themes",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "apiVersion": 1,
+      "targets": [
+        "com.android.settings"
+      ],
+      "allowSystemServer": false,
+      "hasScript": true,
+      "hasDex": false,
+      "sha256": "f0b6db4c6226c2c9da50ed9ce9d925bab6fc3d4ba5b6611d0e942cdc25c17cb1",
+      "sizeBytes": 848,
+      "downloadUrl": "plugins/dev.novacain.arc.settings-entry-style-1.0.0.arc",
+      "descriptionRu": "Применяет готовое оформление строки arc в системных настройках с основным цветом темы."
+    },
+    {
+      "id": "dev.novacain.arc.shade-warm",
+      "name": "Shade Warm-Up",
+      "description": "Pre-warms the notification shade on initial status bar touch to eliminate first-frame pull-down stutter.",
+      "author": "NovaCain",
+      "category": "visual",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "apiVersion": 1,
+      "targets": [
+        "com.android.systemui"
+      ],
+      "allowSystemServer": false,
+      "hasScript": false,
+      "hasDex": true,
+      "sha256": "0682466965d5990a7b5b23e7d0baf642a2261fec46f2cafd9aa5aff68472ce38",
+      "sizeBytes": 4293,
+      "downloadUrl": "plugins/dev.novacain.arc.shade-warm-1.0.0.arc",
+      "descriptionRu": "Заранее подготавливает шторку при касании строки состояния, чтобы сгладить начало раскрытия."
+    },
+    {
+      "id": "dev.novacain.arc.sidekey",
+      "name": "SideKey / Essential Key",
+      "description": "Remaps Essential Key gestures and adds side-button edge pulse feedback, a mini media/battery pill, and launcher return animations.",
+      "author": "NovaCain",
+      "category": "system",
+      "version": "1.0.1",
+      "versionCode": 2,
+      "apiVersion": 1,
+      "targets": [
+        "android",
+        "com.android.systemui",
+        "com.nothing.launcher"
+      ],
+      "allowSystemServer": true,
+      "hasScript": false,
+      "hasDex": true,
+      "sha256": "29de3c9726764ddac03e17922c8e04d7280782c319b034ca8b4e9f339951d804",
+      "sizeBytes": 59128,
+      "downloadUrl": "plugins/dev.novacain.arc.sidekey-1.0.1.arc",
+      "descriptionRu": "Переназначает жесты Essential Key, добавляет подсветку края, мини-панель медиа и батареи и анимации возврата."
+    },
+    {
+      "id": "dev.novacain.arc.unlock-anim",
+      "name": "iOS-Style Unlock Animation",
+      "description": "Lifts, scales, and fades the lockscreen clock and widgets smoothly upward during swipe and fingerprint unlock.",
+      "author": "NovaCain",
+      "category": "motion",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "apiVersion": 1,
+      "targets": [
+        "com.android.systemui"
+      ],
+      "allowSystemServer": false,
+      "hasScript": false,
+      "hasDex": true,
+      "sha256": "60f646c686fd8148f780c76950b98dd6877c9653abbc301577d9ba1ee1b3eac2",
+      "sizeBytes": 6536,
+      "downloadUrl": "plugins/dev.novacain.arc.unlock-anim-1.0.0.arc",
+      "descriptionRu": "Плавно поднимает, масштабирует и скрывает часы и виджеты при разблокировке свайпом или отпечатком."
+    },
+    {
+      "id": "dev.novacain.arc.vertical-qs-sliders",
+      "name": "Vertical QS Sliders",
+      "description": "Adds 1×2 vertical brightness and media volume sliders to Quick Settings tiles with an option to hide the stock brightness bar.",
+      "author": "NovaCain",
+      "category": "visual",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "apiVersion": 1,
+      "targets": [
+        "com.android.systemui"
+      ],
+      "allowSystemServer": false,
+      "hasScript": false,
+      "hasDex": true,
+      "sha256": "e6de63ddb858396f57a9ec4873dc32d63a2b677cbe9d9c445e34b35d8f2052a1",
+      "sizeBytes": 13002,
+      "downloadUrl": "plugins/dev.novacain.arc.vertical-qs-sliders-1.0.0.arc",
+      "descriptionRu": "Добавляет вертикальные плитки 1×2 для яркости и громкости. Штатную полосу яркости можно скрыть."
+    },
+    {
+      "id": "dev.novacain.arc.volume-capsule",
+      "name": "Volume Capsule",
+      "description": "Replaces the stock volume panel with a spring-animated, touch-draggable frosted volume capsule.",
+      "author": "NovaCain",
+      "category": "visual",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "apiVersion": 1,
+      "targets": [
+        "com.android.systemui"
+      ],
+      "allowSystemServer": false,
+      "hasScript": false,
+      "hasDex": true,
+      "sha256": "8ac64f934cbbba8584b880d439201067966e665d6ec965fc276c8752b8b5a349",
+      "sizeBytes": 18009,
+      "downloadUrl": "plugins/dev.novacain.arc.volume-capsule-1.0.0.arc",
+      "descriptionRu": "Заменяет штатную панель громкости перетаскиваемой матовой капсулой с пружинной анимацией."
+    }
+  ],
+  "signingPublicKey": "MCowBQYDK2VwAyEAWfjS5NEhY2IWaAJQ4Bq4twjerEPRQyk18lWi0ZSJVPA="
+}
