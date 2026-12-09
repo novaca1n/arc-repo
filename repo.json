@@ -250,12 +250,12 @@
     },
     {
       "id": "dev.novacain.arc.sidekey",
-      "name": "SideKey / Essential Key",
+      "name": "SideKey",
       "description": "Remaps Essential Key gestures and adds side-button edge pulse feedback, a mini media/battery pill, and launcher return animations.",
       "author": "NovaCain",
       "category": "system",
-      "version": "1.0.1",
-      "versionCode": 2,
+      "version": "1.0.4",
+      "versionCode": 6,
       "apiVersion": 1,
       "targets": [
         "android",
@@ -265,9 +265,9 @@
       "allowSystemServer": true,
       "hasScript": false,
       "hasDex": true,
-      "sha256": "29de3c9726764ddac03e17922c8e04d7280782c319b034ca8b4e9f339951d804",
-      "sizeBytes": 59128,
-      "downloadUrl": "plugins/dev.novacain.arc.sidekey-1.0.1.arc",
+      "sha256": "885b82111b411ab5d828f8c5b0efb86548f865e491eddc615fa1a196385392d8",
+      "sizeBytes": 68095,
+      "downloadUrl": "plugins/dev.novacain.arc.sidekey-1.0.4.arc",
       "descriptionRu": "Переназначает жесты Essential Key, добавляет подсветку края, мини-панель медиа и батареи и анимации возврата."
     },
     {
